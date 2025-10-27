@@ -13,7 +13,7 @@ if not GEMINI_API_KEY:
     raise Exception("❌ GEMINI_API_KEY belum diatur di file .env")
 
 genai.configure(api_key=GEMINI_API_KEY)
-#ai
+
 app = FastAPI(title="CVE Assistant")
 
 def fetch_cve(cve_id: str):
